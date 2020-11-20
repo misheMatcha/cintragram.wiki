@@ -9,6 +9,6 @@
 - Users can like a post
 ### 3. Comments
 - Users can leave comments on posts
-- Users can like a post
+- Users can like a comment
 ### 4. Followers
 - Users can follow other users
